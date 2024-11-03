@@ -1,6 +1,6 @@
 _**Welcome to my portfolio wiki!**_
 
-# C'est quoi un portfolio exemple ?
+# C'est quoi un portfolio ?
 
 Un portfolio, ou portefolio, est un dossier qui regroupe et met en avant les compétences et l'expérience d'une personne. Il sert à montrer ce qu'elle a appris et accompli. Généralement, il est utile dans le cadre d'un recrutement professionnel. En France, on l'appelle également « portefeuille de compétences ».
 
