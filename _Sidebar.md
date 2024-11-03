@@ -1,4 +1,4 @@
-# C'est quoi un portfolio exemple ?
+# C'est quoi un portfolio ?
 # langage utilisé
 ### html
 * C'est quoi le html ?
