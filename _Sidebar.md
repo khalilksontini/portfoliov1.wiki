@@ -9,7 +9,9 @@
 1. git
 * C'est quoi le git ?
 * maitriser le [git](https://git-scm.com/)
-1. kk
-1. mmm
-1. lll
+
+
+
+
+
 
